@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luan Karlos - Desenvolvedor Web Full Stack</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="cursor-personalizado" id="cursor"></div>
+<div class="cursor-seguidor" id="cursor-seguidor"></div>
+<nav class="navbar" id="navbar">
+  <div class="navbar-conteudo">
+    <a href="#inicio" class="navbar-logo">LK<span class="destaque-neon">.</span></a>
+    <ul class="navbar-links" id="navbar-links">
+      <li><a href="#inicio" class="link-menu">Início</a></li>
+      <li><a href="#sobre" class="link-menu">Sobre</a></li>
+      <li><a href="#stack" class="link-menu">Tecnologias</a></li>
+      <li><a href="#projetos" class="link-menu">Projetos</a></li>
+      <li><a href="#experiencia" class="link-menu">Experiência</a></li>
+      <li><a href="#contato" class="link-menu">Contato</a></li>
+    </ul>
+    <button class="menu-hamburguer" id="menu-hamburguer">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="fundo-tech">
+  <div class="grid-tech"></div>
+  <canvas id="canvas-particulas"></canvas>
+</div>
+
+<header class="hero" id="inicio">
+  <div class="hero-conteudo">
+    <p class="hero-tag">// desenvolvedor web full stack</p>
+    <h1 class="hero-nome">LUAN <span class="destaque-neon">LARA</span></h1>
+    <p class="hero-descricao">
+      Criando sites institucionais de alta performance e<br>
+      aplicações web robustas (Front-end & Back-end).
+    </p>
+    <div class="hero-botoes">
+      <a href="#projetos" class="btn-primario">Ver Projetos</a>
+      <a href="#contato" class="btn-secundario">Entrar em Contato</a>
+    </div>
+  </div>
+  <div class="hero-foto-container">
+    <div class="hero-foto-3d" id="foto-3d">
+      <div class="foto-glow"></div>
+      <img src="img/fotominha.png" alt="Luan Karlos" class="fotominha">
+    </div>
+  </div>
+</header>
+
+<section class="secao-sobre" id="sobre">
+  <div class="container-secao">
+    <p class="tag-secao">// sobre mim</p>
+    <h2 class="titulo-secao">Quem é <span class="destaque-neon">Luan Lara</span></h2>
+
+    <div class="sobre-grid">
+      <div class="sobre-texto">
+        <p>Sou desenvolvedor web full stack, apaixonado por transformar ideias em sites e aplicações que realmente funcionam — rápidos, bonitos e feitos com atenção aos detalhes.</p>
+        <p>Trabalho tanto no front-end (o que o usuário vê e interage) quanto no back-end (a lógica, os dados, a segurança por trás de tudo), buscando sempre entregar soluções completas e bem construídas.</p>
+        <p>Gosto de aprender coisas novas constantemente e de encarar cada projeto como uma oportunidade de evoluir.</p>
+      </div>
+
+      <div class="terminal-container">
+        <div class="terminal-header">
+          <span class="terminal-dot vermelho"></span>
+          <span class="terminal-dot amarelo"></span>
+          <span class="terminal-dot verde"></span>
+          <span class="terminal-titulo">luan@dev:~</span>
+        </div>
+        <div class="terminal-corpo" id="terminal-corpo"></div>
+      </div>
+    </div>
+
+    <div class="estatisticas-grid">
+      <div class="estatistica-item">
+        <span class="estatistica-numero" data-alvo="10">0</span>
+        <span class="estatistica-simbolo">+</span>
+        <p class="estatistica-label">Projetos entregues</p>
+      </div>
+      <div class="estatistica-item">
+        <span class="estatistica-numero" data-alvo="2">0</span>
+        <span class="estatistica-simbolo">+</span>
+        <p class="estatistica-label">Anos de experiência</p>
+      </div>
+      <div class="estatistica-item">
+        <span class="estatistica-numero" data-alvo="100">0</span>
+        <span class="estatistica-simbolo">%</span>
+        <p class="estatistica-label">Dedicação em cada projeto</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao-stack" id="stack">
+  <div class="container-secao">
+    <p class="tag-secao">// tecnologias</p>
+    <h2 class="titulo-secao">Minha <span class="destaque-neon">Stack</span></h2>
+    <div class="stack-grid">
+      <div class="stack-item"><div class="stack-icone">🌐</div><p class="stack-nome">HTML5</p></div>
+      <div class="stack-item"><div class="stack-icone">🎨</div><p class="stack-nome">CSS3</p></div>
+      <div class="stack-item"><div class="stack-icone">⚡</div><p class="stack-nome">JavaScript</p></div>
+      <div class="stack-item"><div class="stack-icone">🔥</div><p class="stack-nome">Firebase</p></div>
+      <div class="stack-item"><div class="stack-icone">📦</div><p class="stack-nome">Git & GitHub</p></div>
+      <div class="stack-item"><div class="stack-icone">📱</div><p class="stack-nome">Design Responsivo</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao-projetos" id="projetos">
+  <div class="container-secao">
+    <p class="tag-secao">// meus projetos</p>
+    <h2 class="titulo-secao">Projetos <span class="destaque-neon">Desenvolvidos</span></h2>
+    <div class="projetos-grid">
+      <div class="projeto-card">
+        <div class="projeto-imagem">
+          <img src="img/projeto-lista-presentes.jpg" alt="Lista de Presentes">
+          <div class="projeto-overlay">
+            <a href="https://sitepresentesbeah.web.app/" target="_blank" class="btn-ver-projeto">🔗 Ver site</a>
+          </div>
+        </div>
+        <div class="projeto-info">
+          <h3>Lista de Presentes de Aniversário</h3>
+          <p>Site completo com reserva de presentes em tempo real, painel administrativo, autenticação e controle de estoque via Firebase.</p>
+          <div class="projeto-tags">
+            <span class="tag-tecnologia">HTML</span>
+            <span class="tag-tecnologia">CSS</span>
+            <span class="tag-tecnologia">JavaScript</span>
+            <span class="tag-tecnologia">Firebase</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="projeto-card projeto-em-breve">
+        <div class="projeto-imagem projeto-imagem-vazia"><span class="em-breve-icone">🚀</span></div>
+        <div class="projeto-info"><h3>Em breve</h3><p>Novo projeto a caminho.</p></div>
+      </div>
+
+      <div class="projeto-card projeto-em-breve">
+        <div class="projeto-imagem projeto-imagem-vazia"><span class="em-breve-icone">🚀</span></div>
+        <div class="projeto-info"><h3>Em breve</h3><p>Novo projeto a caminho.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao-experiencia" id="experiencia">
+  <div class="container-secao">
+    <p class="tag-secao">// trajetória</p>
+    <h2 class="titulo-secao">Minha <span class="destaque-neon">Experiência</span></h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-ponto"></div>
+        <div class="timeline-conteudo">
+          <span class="timeline-data">2026</span>
+          <h3>Presente — Evoluindo</h3>
+          <p>Depois de ganhar experiência e continuar estudando e me aperfeiçoando, entrei em janeiro de 2026 na Argo Inteligência Digital como Suporte Técnico N2, prestando atendimento na ALMT. Hoje continuo aprendendo, desenvolvendo projetos e estudando para alcançar meu próximo objetivo: me tornar desenvolvedor</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-ponto"></div>
+        <div class="timeline-conteudo">
+          <span class="timeline-data">2024 - 2025</span>
+          <h3>A virada</h3>
+          <p>Em 2025, depois de dois anos trabalhando como estoquista em uma empresa de ferragens, percebi que precisava seguir minha verdadeira paixão. Comecei a faculdade em fevereiro e, em abril, tive minha primeira oportunidade na área de TI, entrando na NextIP como Suporte Técnico N1. Foi onde aprendi, na prática, sobre servidores, sistemas e resolução de problemas.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-ponto"></div>
+        <div class="timeline-conteudo">
+          <span class="timeline-data">Antes de 2024</span>
+          <h3>O início</h3>
+          <p>Comecei minha jornada na tecnologia por curiosidade e paixão pela área, buscando entender melhor programação e desenvolvimento web.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="secao-contato" id="contato">
+
+  <div class="container-secao">
+
+    <p class="tag-secao">// vamos conversar</p>
+    <h2 class="titulo-secao">Entre em <span class="destaque-neon">Contato</span></h2>
+
+    <p class="contato-descricao">
+      Tem um projeto em mente ou quer trocar uma ideia? Fico feliz em conversar.
+      Me chama em qualquer um dos canais abaixo.
+    </p>
+
+    <div class="contato-grid">
+
+      <a href="https://wa.me/5565984557315" target="_blank" class="contato-card">
+        <div class="contato-icone">💬</div>
+        <h3>WhatsApp</h3>
+        <p>Resposta rápida</p>
+      </a>
+
+      <a href="https://www.linkedin.com/in/luan-karlos-325438202" target="_blank" class="contato-card">
+        <div class="contato-icone">💼</div>
+        <h3>LinkedIn</h3>
+        <p>Rede profissional</p>
+      </a>
+
+      <a href="https://github.com/LuanDeLara" target="_blank" class="contato-card">
+        <div class="contato-icone">💻</div>
+        <h3>GitHub</h3>
+        <p>Veja meu código</p>
+      </a>
+
+    </div>
+
+  </div>
+
+  <footer class="rodape">
+    <p>Desenvolvido por Luan Karlos © 2026</p>
+  </footer>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>
